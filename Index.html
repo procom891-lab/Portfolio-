@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROCOM - Arquitetura & Construção | Portfólio</title>
+    <!-- Carregar Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <!-- Ícones Lucide -->
+    <script type="module" src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        /* Configuração de Fonte Inter */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f9fafb; /* gray-50 */
+            color: #1f2937; /* gray-800 */
+        }
+        /* Cor primária (PROCOM Blue) */
+        .procom-primary { background-color: #1D4ED8; } /* blue-700 */
+        .procom-text-primary { color: #1D4ED8; }
+        .procom-border-primary { border-color: #1D4ED8; }
+        /* Cor de destaque (PROCOM Yellow) */
+        .procom-accent { background-color: #FCD34D; } /* amber-300 */
+
+        /* Estilo para links de navegação no estado hover/ativo */
+        .nav-link:hover {
+            color: #1D4ED8; /* blue-700 */
+        }
+        .section-padding {
+            padding: 4rem 1rem;
+        }
+        @media (min-width: 640px) {
+            .section-padding {
+                padding: 6rem 2rem;
+            }
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- 1. CABEÇALHO E NAVEGAÇÃO -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logotipo/Marca -->
+                <a href="#inicio" class="text-3xl font-extrabold procom-text-primary flex items-center space-x-2 transition duration-300 transform hover:scale-105">
+                    <i data-lucide="architecture" class="w-6 h-6"></i>
+                    <span>PROCOM</span>
+                </a>
+
+                <!-- Navegação Desktop -->
+                <nav class="hidden md:flex space-x-8 font-medium">
+                    <a href="#inicio" class="nav-link text-gray-600 hover:text-blue-700 transition duration-150">Início</a>
+                    <a href="#portfolio" class="nav-link text-gray-600 hover:text-blue-700 transition duration-150">Portfólio</a>
+                    <a href="#servicos" class="nav-link text-gray-600 hover:text-blue-700 transition duration-150">Serviços</a>
+                    <a href="#contactos" class="bg-blue-700 text-white px-4 py-2 rounded-lg hover:bg-blue-800 transition duration-300 shadow-md">Contactos</a>
+                </nav>
+
+                <!-- Botão do Menu Mobile -->
+                <button id="mobile-menu-button" class="md:hidden p-2 text-gray-700 hover:text-blue-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" aria-label="Abrir Menu">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Menu Mobile (oculto por padrão) -->
+        <nav id="mobile-menu" class="hidden md:hidden bg-white shadow-lg border-t border-gray-100 py-2">
+            <div class="flex flex-col space-y-2 px-4 pb-2">
+                <a href="#inicio" class="nav-link text-gray-700 hover:bg-gray-100 p-2 rounded-lg transition duration-150" onclick="toggleMenu()">Início</a>
+                <a href="#portfolio" class="nav-link text-gray-700 hover:bg-gray-100 p-2 rounded-lg transition duration-150" onclick="toggleMenu()">Portfólio</a>
+                <a href="#servicos" class="nav-link text-gray-700 hover:bg-gray-100 p-2 rounded-lg transition duration-150" onclick="toggleMenu()">Serviços</a>
+                <a href="#contactos" class="bg-blue-700 text-white text-center p-2 rounded-lg mt-2 hover:bg-blue-800 transition duration-300" onclick="toggleMenu()">Contactos</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- 2. SECÇÃO HERO (INÍCIO) -->
+    <section id="inicio" class="section-padding procom-primary text-white text-center">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+            <h1 class="text-4xl sm:text-6xl font-extrabold mb-4 leading-tight">
+                Construindo o Futuro, Projeto a Projeto.
+            </h1>
+            <p class="text-xl sm:text-2xl mb-8 font-light max-w-3xl mx-auto">
+                Na PROCOM, unimos Arquitetura Inovadora e Excelência em Construção para materializar a sua visão.
+            </p>
+            <a href="#portfolio" class="inline-flex items-center justify-center px-8 py-3 text-lg font-semibold bg-white text-blue-700 rounded-full shadow-xl hover:bg-gray-100 transition duration-300 transform hover:scale-105">
+                Ver Portfólio <i data-lucide="arrow-right" class="w-5 h-5 ml-2"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- 3. SECÇÃO PORTFÓLIO -->
+    <section id="portfolio" class="section-padding bg-white">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-sm font-semibold uppercase tracking-wider procom-text-primary">Os Nossos Projetos</span>
+                <h2 class="text-3xl sm:text-4xl font-bold mt-2">Destaques em Arquitetura e Construção</h2>
+                <p class="mt-4 text-lg text-gray-600 max-w-3xl mx-auto">
+                    Apresentamos uma seleção do nosso trabalho, refletindo a nossa paixão por design e rigor técnico.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- INSTRUÇÃO: Substitua os links do 'src' abaixo pelos URLs das suas próprias imagens. -->
+
+                <!-- Projeto 1: Residencial de Luxo -->
+                <div class="bg-gray-50 rounded-xl shadow-lg overflow-hidden transition duration-300 transform hover:shadow-xl hover:-translate-y-1">
+                    <!-- Placeholder: Imagem de um projeto residencial -->
+                    <img src="https://placehold.co/600x400/1D4ED8/ffffff?text=Residencial+Luxo" alt="Imagem de um projeto residencial de luxo" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <span class="inline-block px-3 py-1 text-xs font-semibold rounded-full procom-accent text-gray-800 mb-2">Arquitetura</span>
+                        <h3 class="text-xl font-bold mb-2">Moradia Contemporânea (Maputo)</h3>
+                        <p class="text-gray-600 text-sm">Design minimalista focado em eficiência energética e espaços abertos com vista panorâmica.</p>
+                    </div>
+                </div>
+
+                <!-- Projeto 2: Edifício Comercial -->
+                <div class="bg-gray-50 rounded-xl shadow-lg overflow-hidden transition duration-300 transform hover:shadow-xl hover:-translate-y-1">
+                    <!-- Placeholder: Imagem de um edifício comercial moderno -->
+                    <img src="https://placehold.co/600x400/FCD34D/1f2937?text=Edificio+Comercial" alt="Imagem de um edifício comercial moderno" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <span class="inline-block px-3 py-1 text-xs font-semibold rounded-full procom-primary text-white mb-2">Construção</span>
+                        <h3 class="text-xl font-bold mb-2">Sede Corporativa (Beira)</h3>
+                        <p class="text-gray-600 text-sm">Gestão e execução completa da construção, garantindo prazos e qualidade superior.</p>
+                    </div>
+                </div>
+
+                <!-- Projeto 3: Reabilitação Urbana -->
+                <div class="bg-gray-50 rounded-xl shadow-lg overflow-hidden transition duration-300 transform hover:shadow-xl hover:-translate-y-1">
+                    <!-- Placeholder: Imagem de um projeto de reabilitação -->
+                    <img src="https://placehold.co/600x400/1D4ED8/ffffff?text=Reabilitacao+Urbana" alt="Imagem de um projeto de reabilitação urbana" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <span class="inline-block px-3 py-1 text-xs font-semibold rounded-full procom-accent text-gray-800 mb-2">Reabilitação</span>
+                        <h3 class="text-xl font-bold mb-2">Lofts Históricos (Quelimane)</h3>
+                        <p class="text-gray-600 text-sm">Restauração e conversão de um antigo edifício industrial em habitações modernas.</p>
+                    </div>
+                </div>
+
+                <!-- Projeto 4: Design de Interiores -->
+                <div class="bg-gray-50 rounded-xl shadow-lg overflow-hidden transition duration-300 transform hover:shadow-xl hover:-translate-y-1">
+                    <!-- Placeholder: Imagem de um interior de escritório -->
+                    <img src="https://placehold.co/600x400/FCD34D/1f2937?text=Design+Interiores" alt="Imagem de design de interiores de escritório" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <span class="inline-block px-3 py-1 text-xs font-semibold rounded-full procom-accent text-gray-800 mb-2">Design</span>
+                        <h3 class="text-xl font-bold mb-2">Clínica Médica Funcional</h3>
+                        <p class="text-gray-600 text-sm">Projeto de interiores que otimiza o fluxo de trabalho e proporciona conforto aos pacientes.</p>
+                    </div>
+                </div>
+
+                <!-- Projeto 5: Infraestrutura Pública -->
+                <div class="bg-gray-50 rounded-xl shadow-lg overflow-hidden transition duration-300 transform hover:shadow-xl hover:-translate-y-1">
+                    <!-- Placeholder: Imagem de uma ponte ou infraestrutura -->
+                    <img src="https://placehold.co/600x400/1D4ED8/ffffff?text=Infraestrutura" alt="Imagem de um projeto de infraestrutura pública" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <span class="inline-block px-3 py-1 text-xs font-semibold rounded-full procom-primary text-white mb-2">Engenharia</span>
+                        <h3 class="text-xl font-bold mb-2">Parque Urbano Sustentável</h3>
+                        <p class="text-gray-600 text-sm">Desenvolvimento de soluções de engenharia e paisagismo para espaço de lazer público.</p>
+                    </div>
+                </div>
+
+                <!-- Projeto 6: Edifício Multifamiliar -->
+                <div class="bg-gray-50 rounded-xl shadow-lg overflow-hidden transition duration-300 transform hover:shadow-xl hover:-translate-y-1">
+                    <!-- Placeholder: Imagem de um prédio de apartamentos -->
+                    <img src="https://placehold.co/600x400/FCD34D/1f2937?text=Edificio+Habitacional" alt="Imagem de um edifício habitacional multifamiliar" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <span class="inline-block px-3 py-1 text-xs font-semibold rounded-full procom-primary text-white mb-2">Construção</span>
+                        <h3 class="text-xl font-bold mb-2">Edifício Mar (Nacala)</h3>
+                        <p class="text-gray-600 text-sm">Construção de um complexo de apartamentos com certificação energética de classe A.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="#contactos" class="inline-flex items-center justify-center px-6 py-3 text-base font-semibold bg-blue-700 text-white rounded-lg shadow-lg hover:bg-blue-800 transition duration-300 transform hover:scale-[1.02]">
+                    Solicitar Orçamento <i data-lucide="mail" class="w-4 h-4 ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. SECÇÃO SERVIÇOS -->
+    <section id="servicos" class="section-padding procom-primary text-white">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-sm font-semibold uppercase tracking-wider procom-accent">O Que Fazemos</span>
+                <h2 class="text-3xl sm:text-4xl font-bold mt-2">Os Nossos Serviços Integrados</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                
+                <!-- Serviço 1: Arquitetura e Design -->
+                <div class="bg-blue-800 p-6 rounded-xl shadow-xl hover:bg-blue-900 transition duration-300 transform hover:scale-[1.03]">
+                    <i data-lucide="pencil-ruler" class="w-10 h-10 procom-accent mb-4"></i>
+                    <h3 class="text-xl font-bold mb-3">Arquitetura e Design</h3>
+                    <p class="text-blue-200 text-sm">Conceção e desenvolvimento de projetos arquitetónicos, licenciamentos, e design de interiores funcional e estético.</p>
+                </div>
+                
+                <!-- Serviço 2: Construção Civil -->
+                <div class="bg-blue-800 p-6 rounded-xl shadow-xl hover:bg-blue-900 transition duration-300 transform hover:scale-[1.03]">
+                    <i data-lucide="hard-hat" class="w-10 h-10 procom-accent mb-4"></i>
+                    <h3 class="text-xl font-bold mb-3">Construção e Reabilitação</h3>
+                    <p class="text-blue-200 text-sm">Execução de obras de raiz, remodelações e reabilitação urbana com rigor, qualidade e inovação construtiva.</p>
+                </div>
+                
+                <!-- Serviço 3: Gestão de Projetos -->
+                <div class="bg-blue-800 p-6 rounded-xl shadow-xl hover:bg-blue-900 transition duration-300 transform hover:scale-[1.03]">
+                    <i data-lucide="tally-1" class="w-10 h-10 procom-accent mb-4"></i>
+                    <h3 class="text-xl font-bold mb-3">Gestão e Fiscalização</h3>
+                    <p class="text-blue-200 text-sm">Controlo de custos, prazos e qualidade. Fiscalização técnica para garantir a conformidade da obra com o projeto.</p>
+                </div>
+                
+                <!-- Serviço 4: Consultoria Técnica -->
+                <div class="bg-blue-800 p-6 rounded-xl shadow-xl hover:bg-blue-900 transition duration-300 transform hover:scale-[1.03]">
+                    <i data-lucide="lightbulb" class="w-10 h-10 procom-accent mb-4"></i>
+                    <h3 class="text-xl font-bold mb-3">Engenharia e Consultoria</h3>
+                    <p class="text-blue-200 text-sm">Estudos de viabilidade, engenharia de estruturas, térmica e acústica, e consultoria técnica especializada.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. SECÇÃO CONTACTOS -->
+    <section id="contactos" class="section-padding bg-gray-50">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-sm font-semibold uppercase tracking-wider procom-text-primary">Fale Connosco</span>
+                <h2 class="text-3xl sm:text-4xl font-bold mt-2">Vamos Começar o Seu Próximo Projeto</h2>
+            </div>
+
+            <div class="flex flex-col lg:flex-row gap-12 max-w-5xl mx-auto">
+                
+                <!-- Formulário de Contacto -->
+                <div class="lg:w-1/2 bg-white p-8 rounded-xl shadow-2xl">
+                    <h3 class="text-2xl font-bold mb-6">Envie-nos uma Mensagem</h3>
+                    <form onsubmit="event.preventDefault(); showConfirmation();">
+                        <div class="mb-4">
+                            <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Nome Completo</label>
+                            <input type="text" id="name" name="name" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500 transition duration-150">
+                        </div>
+                        <div class="mb-4">
+                            <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+                            <input type="email" id="email" name="email" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500 transition duration-150">
+                        </div>
+                        <div class="mb-4">
+                            <label for="service" class="block text-sm font-medium text-gray-700 mb-1">Serviço de Interesse</label>
+                            <select id="service" name="service" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500 transition duration-150 bg-white">
+                                <option value="">Selecione um Serviço</option>
+                                <option value="Arquitetura">Arquitetura e Design</option>
+                                <option value="Construcao">Construção Civil</option>
+                                <option value="Gestao">Gestão de Projetos</option>
+                                <option value="Consultoria">Consultoria Técnica</option>
+                            </select>
+                        </div>
+                        <div class="mb-6">
+                            <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Mensagem/Detalhes do Projeto</label>
+                            <textarea id="message" name="message" rows="4" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500 transition duration-150"></textarea>
+                        </div>
+                        <button type="submit" class="w-full procom-primary text-white py-3 rounded-lg font-semibold shadow-md hover:bg-blue-800 transition duration-300 transform hover:scale-[1.01]">
+                            Enviar Pedido
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Informações de Contacto ATUALIZADAS -->
+                <div class="lg:w-1/2 bg-gray-100 p-8 rounded-xl shadow-lg">
+                    <h3 class="text-2xl font-bold mb-6 procom-text-primary">Detalhes de Contacto</h3>
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <i data-lucide="map-pin" class="w-6 h-6 shrink-0 mt-1 procom-text-primary"></i>
+                            <div class="ml-4">
+                                <p class="font-semibold">Localização</p>
+                                <p class="text-gray-600">EN6 Manga, Beira, Moçambique</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i data-lucide="phone" class="w-6 h-6 shrink-0 mt-1 procom-text-primary"></i>
+                            <div class="ml-4">
+                                <p class="font-semibold">Telefone</p>
+                                <p class="text-gray-600">+258 871238650</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i data-lucide="mail" class="w-6 h-6 shrink-0 mt-1 procom-text-primary"></i>
+                            <div class="ml-4">
+                                <p class="font-semibold">Email</p>
+                                <p class="text-gray-600">procom891@gmail.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Links Sociais -->
+                    <div class="mt-10">
+                        <p class="font-semibold mb-3 procom-text-primary">Siga-nos</p>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-gray-600 hover:text-blue-700 transition duration-150" aria-label="LinkedIn"><i data-lucide="linkedin" class="w-6 h-6"></i></a>
+                            <a href="#" class="text-gray-600 hover:text-blue-700 transition duration-150" aria-label="Instagram"><i data-lucide="instagram" class="w-6 h-6"></i></a>
+                            <a href="#" class="text-gray-600 hover:text-blue-700 transition duration-150" aria-label="Facebook"><i data-lucide="facebook" class="w-6 h-6"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. RODAPÉ -->
+    <footer class="procom-primary py-8">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center text-blue-200">
+            <p class="mb-2">&copy; <span id="current-year"></span> PROCOM - Arquitetura & Construção. Todos os direitos reservados.</p>
+            <p class="text-sm">Excelência em cada projeto, da conceção à entrega.</p>
+        </div>
+    </footer>
+
+    <!-- Modal de Confirmação (Substitui o alert()) -->
+    <div id="confirmation-modal" class="fixed inset-0 bg-gray-900 bg-opacity-75 hidden items-center justify-center z-[1000]">
+        <div class="bg-white p-6 sm:p-8 rounded-xl shadow-2xl max-w-sm w-11/12 text-center transform transition-all duration-300 scale-95 opacity-0" id="modal-content">
+            <i data-lucide="check-circle" class="w-12 h-12 text-green-500 mx-auto mb-4"></i>
+            <h4 class="text-xl font-bold mb-3">Mensagem Enviada!</h4>
+            <p class="text-gray-600 mb-5">Obrigado pelo seu contacto. A PROCOM irá responder à sua solicitação o mais brevemente possível.</p>
+            <button onclick="closeConfirmation()" class="procom-primary text-white px-4 py-2 rounded-lg font-semibold hover:bg-blue-800 transition duration-200">
+                Fechar
+            </button>
+        </div>
+    </div>
+
+    <!-- JavaScript para Interatividade -->
+    <script>
+        // Função para alternar o menu mobile
+        function toggleMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const buttonIcon = document.querySelector('#mobile-menu-button i');
+            if (menu.classList.contains('hidden')) {
+                menu.classList.remove('hidden');
+                // Altera o ícone para fechar (X)
+                if (buttonIcon.getAttribute('data-lucide') === 'menu') {
+                    buttonIcon.setAttribute('data-lucide', 'x');
+                    lucide.createIcons(); // Recriar o ícone
+                }
+            } else {
+                menu.classList.add('hidden');
+                // Altera o ícone de volta para menu
+                if (buttonIcon.getAttribute('data-lucide') === 'x') {
+                    buttonIcon.setAttribute('data-lucide', 'menu');
+                    lucide.createIcons(); // Recriar o ícone
+                }
+            }
+        }
+
+        // Adicionar evento ao botão de menu
+        document.getElementById('mobile-menu-button').addEventListener('click', toggleMenu);
+
+        // Função para mostrar o modal de confirmação
+        function showConfirmation() {
+            const modal = document.getElementById('confirmation-modal');
+            const content = document.getElementById('modal-content');
+            modal.classList.remove('hidden', 'items-center', 'justify-center');
+            modal.classList.add('flex', 'items-center', 'justify-center');
+            
+            // Forçar reflow para garantir a transição
+            void content.offsetWidth; 
+            
+            content.classList.remove('scale-95', 'opacity-0');
+            content.classList.add('scale-100', 'opacity-100');
+
+            // Recriar ícones lucide dentro do modal
+            lucide.createIcons();
+        }
+
+        // Função para fechar o modal de confirmação
+        function closeConfirmation() {
+            const modal = document.getElementById('confirmation-modal');
+            const content = document.getElementById('modal-content');
+
+            content.classList.remove('scale-100', 'opacity-100');
+            content.classList.add('scale-95', 'opacity-0');
+
+            setTimeout(() => {
+                modal.classList.remove('flex', 'items-center', 'justify-center');
+                modal.classList.add('hidden');
+            }, 300); // Espera a transição acabar
+        }
+
+        // Define o ano atual no rodapé
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Inicializa os ícones do Lucide
+        window.onload = function() {
+            lucide.createIcons();
+        };
+
+    </script>
+</body>
+</html>
